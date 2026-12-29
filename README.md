@@ -20,5 +20,15 @@ Open the folder in NetBeans and click **Run**.
 Methods, arrays, loops, if/switch, and exception handling.
 
 ## About
-A team project for the Programming Fundamentals course. Flowcharts are in the `flowcharts` folder (open with draw.io).
+A team project for the Programming Fundamentals course. Flowcharts are in the `flowcharts` folder.
 
+## Flowcharts
+
+### Main
+![Main](flowcharts/Flowchart1-Main.drawio.png)
+
+### Add Course
+![Add Course](flowcharts/Flowchart2-AddCourse.drawio.png)
+
+### Report
+![Report](flowcharts/Flowchart3-Report.drawio.png)
